@@ -13,6 +13,7 @@ local games = {
     [9186719164]       = "https://raw.githubusercontent.com/4LynxX/all_Game/refs/heads/main/sp.lua",
     [10200395747]     = "https://raw.githubusercontent.com/4LynxX/all_Game/refs/heads/main/gag2.lua",
     [10765288803]     = "https://raw.githubusercontent.com/4LynxX/all_Game/refs/heads/main/bsae.lua",
+    [10774764208]     = "https://raw.githubusercontent.com/4LynxX/all_Game/refs/heads/main/animepixels.lua",
     [10766972131]     = "https://raw.githubusercontent.com/4LynxX/all_Game/refs/heads/main/throwafood.lua"
 }
 
